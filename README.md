@@ -5,8 +5,9 @@ Client-server chat using Go `net/rpc`, **Polling** approach.
 ## Run
 ```
 go run ./server                      # terminal 1  (default :1234)
-go run ./client -name alice          # terminal 2
-go run ./client -name bob            # terminal 3
+go run ./client -name sirii          # terminal 2
+go run ./client -name alice            # terminal 3
+go run ./client -name ali              # terminal 4
 ```
 Client commands: `/users`, `/quit`, or any text to broadcast. Ctrl+C also exits cleanly.
 
